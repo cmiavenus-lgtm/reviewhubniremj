@@ -1,0 +1,171 @@
+/* Library Page Styles */
+.library-filters {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.library-filters select {
+    padding: 12px 16px;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+}
+
+.reviewers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.reviewer-card {
+    background: white;
+    border-radius: var(--radius-card);
+    border: 1px solid var(--border);
+    padding: 20px;
+    transition: all 0.2s;
+}
+
+.reviewer-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 95, 63, 0.15);
+}
+
+.reviewer-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 12px;
+}
+
+.reviewer-card-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+    flex: 1;
+}
+
+.reviewer-card-body {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.reviewer-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.date-text {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Reviewer Viewer Styles */
+.reviewer-viewer {
+    max-width: 100%;
+}
+
+.viewer-section {
+    margin-bottom: 32px;
+}
+
+.viewer-section h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--surface);
+}
+
+.viewer-section h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+.viewer-section p {
+    line-height: 1.8;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.concepts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.concept-item {
+    padding: 16px;
+    background: var(--surface);
+    border-radius: 12px;
+    border-left: 4px solid var(--primary);
+}
+
+.concept-item strong {
+    color: var(--primary);
+}
+
+.content-block {
+    margin-bottom: 24px;
+    padding: 20px;
+    background: var(--surface);
+    border-radius: 12px;
+}
+
+.content-block ul {
+    margin-top: 12px;
+    padding-left: 24px;
+}
+
+.content-block li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.reminders-list {
+    padding-left: 24px;
+}
+
+.reminders-list li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+.question-item {
+    padding: 16px;
+    background: var(--surface);
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.question-item strong {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.question-item ul {
+    margin-top: 8px;
+    padding-left: 24px;
+}
+
+.question-item li {
+    margin-bottom: 4px;
+}

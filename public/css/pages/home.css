@@ -1,0 +1,264 @@
+/* Home Page */
+.home-page {
+    max-width: 1100px;
+}
+
+.home-welcome h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1A1A2A;
+    margin: 0 0 2px 0;
+}
+
+.home-welcome p {
+    font-size: 12px;
+    color: #6B7280;
+    margin: 0 0 16px 0;
+}
+
+/* Stats */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    box-shadow: 0 2px 8px rgba(45,95,63,0.1);
+}
+
+.stat-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.stat-icon i {
+    font-size: 13px;
+}
+
+.stat-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1A1A2A;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 10px;
+    color: #6B7280;
+    margin-top: 2px;
+}
+
+/* Tip Banner */
+.tip-banner {
+    background: #F1F8F4;
+    padding: 8px 14px;
+    border-radius: 7px;
+    border-left: 3px solid #7CB342;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tip-banner i {
+    font-size: 12px;
+    color: #7CB342;
+    flex-shrink: 0;
+}
+
+.tip-banner span {
+    font-size: 11px;
+    color: #374151;
+    line-height: 1.5;
+}
+
+.tip-banner strong {
+    color: #2D5F3F;
+}
+
+/* Home Grid */
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.home-section {
+    background: white;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #E5E7EB;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    font-size: 11px;
+    font-weight: 600;
+    color: #1A1A2A;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.section-header a {
+    font-size: 11px;
+    font-weight: 500;
+    color: #2D5F3F;
+    text-decoration: none;
+}
+
+.section-header a:hover {
+    text-decoration: underline;
+}
+
+/* Reviewer Cards */
+.recent-reviewers {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.reviewer-card-mini {
+    padding: 8px 10px;
+    background: #F9FAFB;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.15s;
+    border: 1px solid transparent;
+}
+
+.reviewer-card-mini:hover {
+    background: white;
+    border-color: #2D5F3F;
+    transform: translateX(3px);
+}
+
+.reviewer-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 3px;
+}
+
+.reviewer-card-mini h3 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1A1A2A;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.reviewer-card-meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 10px;
+}
+
+.date-text {
+    color: #9CA3AF;
+}
+
+/* Chart */
+.chart-container {
+    width: 100%;
+    height: 140px;
+}
+
+/* Quick Actions */
+.quick-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.quick-actions .btn {
+    font-size: 12px;
+    padding: 7px 14px;
+}
+
+/* Continue Studying Banner */
+.continue-studying-banner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-left: 3px solid #2D5F3F;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.continue-studying-banner:hover {
+    box-shadow: 0 2px 10px rgba(45,95,63,0.12);
+    border-color: #7CB342;
+    border-left-color: #2D5F3F;
+}
+
+.continue-studying-icon {
+    font-size: 26px;
+    color: #2D5F3F;
+    flex-shrink: 0;
+}
+
+.continue-studying-info { flex: 1; min-width: 0; }
+
+.continue-studying-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #7CB342;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.continue-studying-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1A1A2A;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.continue-studying-meta {
+    font-size: 11px;
+    color: #6B7280;
+    margin-top: 2px;
+}
+
+.continue-studying-actions {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}

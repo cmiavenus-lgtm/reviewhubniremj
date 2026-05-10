@@ -1,0 +1,374 @@
+/* Progress Page */
+.gh-profile {
+    font-family: 'Inter', sans-serif;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 4px 32px;
+}
+
+/* Profile Banner */
+.gh-profile-banner {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    padding: 24px 28px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.gh-profile-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.gh-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2D5F3F, #7CB342);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+    box-shadow: 0 4px 12px rgba(45, 95, 63, 0.25);
+    flex-shrink: 0;
+}
+
+.gh-profile-info h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 6px 0;
+}
+
+.gh-profile-info .gh-email {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.gh-profile-meta {
+    display: flex;
+    gap: 14px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    flex-wrap: wrap;
+}
+
+.gh-profile-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.gh-profile-stats {
+    display: flex;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+.gh-stat-item {
+    text-align: center;
+    min-width: 64px;
+}
+
+.gh-stat-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+    display: block;
+}
+
+.gh-stat-label {
+    font-size: 11px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Two-column layout */
+.gh-two-column {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.gh-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: sticky;
+    top: 0;
+}
+
+.gh-sidebar-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    padding: 16px 18px;
+}
+
+.gh-sidebar-card h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 14px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.gh-sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.gh-sidebar-item:last-child { margin-bottom: 0; }
+
+.gh-sidebar-icon {
+    width: 16px;
+    color: var(--text-secondary);
+    flex-shrink: 0;
+}
+
+.gh-sidebar-label { color: var(--text-secondary); }
+
+.gh-sidebar-value {
+    color: var(--text);
+    font-weight: 600;
+    margin-left: auto;
+    text-align: right;
+    max-width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Main content */
+.gh-main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+
+.gh-section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    padding: 18px 22px;
+}
+
+.gh-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.gh-section-header h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0;
+}
+
+.gh-section-header a {
+    font-size: 12px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.gh-section-header a:hover { color: var(--primary-light); }
+
+/* Pinned grid - 3 cols on wide, 2 on medium */
+.gh-pinned-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.gh-pin-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    background: white;
+    transition: all 0.2s;
+}
+
+.gh-pin-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 95, 63, 0.1);
+    border-color: var(--primary-light);
+}
+
+.gh-pin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.gh-pin-icon { font-size: 18px; }
+
+.gh-pin-tag {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: var(--surface);
+    padding: 2px 7px;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+}
+
+.gh-pin-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.gh-pin-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.gh-pin-desc {
+    font-size: 11px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+/* CTA banner (empty state) */
+.gh-cta-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 4px 0;
+}
+
+.gh-cta-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    color: var(--primary);
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.gh-cta-text h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 3px 0;
+}
+
+.gh-cta-text p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.gh-cta-btn {
+    margin-left: auto;
+    padding: 9px 18px;
+    background: linear-gradient(135deg, #2D5F3F, #7CB342);
+    color: white;
+    border: none;
+    border-radius: var(--radius-btn);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s;
+}
+
+.gh-cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 95, 63, 0.3);
+}
+
+/* Chart */
+.chart-container {
+    width: 100%;
+    height: 220px;
+    position: relative;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* Exam history table */
+.exam-history-table { overflow-x: auto; }
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table thead { background: var(--surface); }
+
+.data-table th {
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.data-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text);
+}
+
+.data-table tbody tr:hover { background: var(--surface); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .gh-two-column { grid-template-columns: 1fr; }
+    .gh-sidebar { position: static; }
+    .gh-profile-banner { flex-direction: column; align-items: flex-start; }
+    .gh-profile-stats { width: 100%; justify-content: space-around; }
+}
+
+@media (max-width: 768px) {
+    .gh-pinned-grid { grid-template-columns: 1fr 1fr; }
+    .gh-profile-stats { gap: 12px; }
+}
+
+@media (max-width: 480px) {
+    .gh-pinned-grid { grid-template-columns: 1fr; }
+}

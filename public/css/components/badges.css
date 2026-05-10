@@ -1,0 +1,69 @@
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-easy { 
+    background: #f1f8e9; 
+    color: #2D5F3F; 
+    border: 1px solid #7CB342;
+}
+
+.badge-medium { 
+    background: #fff8e1; 
+    color: #f57f17; 
+    border: 1px solid #fbc02d;
+}
+
+.badge-hard { 
+    background: #ffebee; 
+    color: #c62828; 
+    border: 1px solid #ef5350;
+}
+
+.subject-badge {
+    padding: 4px 12px;
+    background: var(--surface);
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.grade-badge {
+    padding: 4px 12px;
+    background: #e8f5e9;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.score-badge {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.score-badge.excellent {
+    background: #f1f8e9;
+    color: var(--success);
+}
+
+.score-badge.good {
+    background: #fff8e1;
+    color: var(--warning);
+}
+
+.score-badge.needs-improvement {
+    background: #ffebee;
+    color: var(--danger);
+}

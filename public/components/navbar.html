@@ -1,0 +1,33 @@
+<nav class="navbar">
+    <button id="sidebar-toggle" class="hamburger-btn" title="Toggle Sidebar">
+        <i class="fas fa-bars"></i>
+    </button>
+    <div class="navbar-brand">
+        <i class="fas fa-brain"></i>
+        <span>ReviewHub</span>
+    </div>
+    <div class="navbar-search" id="navbarSearch">
+        <i class="fas fa-search navbar-search-icon"></i>
+        <input type="text" id="navbarSearchInput" placeholder="Search reviewers..." autocomplete="off">
+        <div class="navbar-search-results" id="navbarSearchResults"></div>
+    </div>
+    <button id="pomodoro-toggle-btn" onclick="window.pomodoroTimer.toggle()" title="Pomodoro Timer" style="
+        background: none;
+        border: 1px solid #E5E7EB;
+        color: #6B7280;
+        padding: 6px 12px;
+        border-radius: 50px;
+        font-size: 12px;
+        font-weight: 600;
+        font-family: 'Inter', sans-serif;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        transition: all 0.2s;
+        white-space: nowrap;
+        margin-left: 8px;
+    " onmouseover="this.style.borderColor='#2D5F3F';this.style.color='#2D5F3F';this.style.background='#F1F8F4'" onmouseout="this.style.borderColor='#E5E7EB';this.style.color='#6B7280';this.style.background='none'">
+        <i class="fas fa-clock"></i> Timer
+    </button>
+</nav>

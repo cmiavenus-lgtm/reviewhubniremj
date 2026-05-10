@@ -1,0 +1,17 @@
+/* CSS Variables */
+:root {
+    --primary: #2D5F3F;
+    --primary-dark: #1a3d28;
+    --primary-light: #7CB342;
+    --success: #7CB342;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --bg: #FFFFFF;
+    --surface: #F8F9FA;
+    --text: #1A1A2A;
+    --text-secondary: #6B7280;
+    --border: #E5E7EB;
+    --radius-card: 16px;
+    --radius-btn: 50px;
+    --sidebar-width: 250px;
+}

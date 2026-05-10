@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReviewHub - Admin Dashboard</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Lucide Icons (Modern Icon Library) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/auth-split.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <!-- Admin Auth Section -->
+    <div id="admin-auth-container" class="auth-split-container">
+        <!-- Admin Login Form -->
+        <div id="admin-login-section" class="auth-split-section">
+            <!-- LEFT SIDE (FIXED) -->
+            <div class="auth-left">
+                <div class="auth-form-container">
+                    <div class="auth-logo">
+                        <a href="/" class="logo-link">
+                            <div class="logo-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <span class="logo-text">ReviewHub</span>
+                        </a>
+                        <span class="admin-badge">Admin Portal</span>
+                    </div>
+                    
+                    <div class="auth-header-text">
+                        <h1>Admin Dashboard</h1>
+                        <p>Sign in to access admin controls</p>
+                    </div>
+
+                    <form id="admin-login-form" class="auth-form">
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="admin-login-email" required placeholder="Enter admin email">
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <div class="password-input-wrapper">
+                                <input type="password" id="admin-login-password" required placeholder="Enter password">
+                                <button type="button" class="toggle-password" onclick="togglePassword('admin-login-password')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row-between">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="admin-remember-me">
+                                <span>Remember me</span>
+                            </label>
+                            <a href="#" id="admin-show-forgot" class="link-primary">Forgot password?</a>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Sign In</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+
+                    <div class="auth-back-link">
+                        <a href="/"><i class="fas fa-arrow-left"></i> Back to home</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE (SCROLLABLE) -->
+            <div class="auth-right admin-right">
+                <div class="auth-right-content">
+                    <div class="auth-right-inner">
+                        <div class="badge-pill admin-badge-pill">
+                            <div class="pulse-dot"></div>
+                            <span>Administration Panel</span>
+                        </div>
+
+                        <h2 class="auth-right-title">
+                            System<br>
+                            <span class="gradient-text">Management</span>
+                        </h2>
+                        <p class="auth-right-subtitle">
+                            Full control over ReviewHub system. Manage users, reviewers, subjects, and monitor analytics.
+                        </p>
+
+                        <div class="feature-image-card">
+                            <div class="image-glow admin-glow"></div>
+                            <div class="image-frame">
+                                <div class="image-shimmer"></div>
+                                <div class="image-content admin-image">
+                                    <i class="fas fa-cog"></i>
+                                </div>
+                                <div class="image-badge">
+                                    <div class="badge-icon">
+                                        <i class="fas fa-lock-open"></i>
+                                    </div>
+                                    <div class="badge-text">
+                                        <div class="badge-title">Secure Access</div>
+                                        <div class="badge-subtitle">Admin Controls</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stats-row">
+                            <div class="stat-box">
+                                <div class="stat-icon purple">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-value">Manage</div>
+                                <div class="stat-label">All Users</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon orange">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="stat-value">View</div>
+                                <div class="stat-label">Analytics</div>
+                            </div>
+                        </div>
+
+                        <div class="features-list">
+                            <h3>Admin Features</h3>
+                            
+                            <div class="feature-item purple">
+                                <div class="feature-icon">
+                                    <i class="fas fa-users-cog"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>User Management</h4>
+                                    <p>View, edit, and manage all registered users</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item orange">
+                                <div class="feature-icon">
+                                    <i class="fas fa-book-reader"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Reviewer Management</h4>
+                                    <p>Manage and monitor all study reviewers</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item pink">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Reports & Analytics</h4>
+                                    <p>Monitor system activity and user statistics</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item cyan">
+                                <div class="feature-icon">
+                                    <i class="fas fa-sliders-h"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>System Settings</h4>
+                                    <p>Configure and manage system parameters</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard Container -->
+    <div id="admin-container" style="display: none;">
+        <!-- Navbar -->
+        <div id="admin-navbar-container"></div>
+
+        <!-- Sidebar -->
+        <div id="admin-sidebar-container"></div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div id="admin-page-content" class="page-content fade-in"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="/js/components/ConfirmModal.js"></script>
+    <script src="/js/components/CustomSelect.js"></script>
+    <script src="/js/components/CustomSelectHelper.js"></script>
+    <script src="/js/admin/adminApp.js"></script>
+    <script src="/js/admin/pages/adminDashboard.js"></script>
+    <script src="/js/admin/pages/manageUsers.js"></script>
+    <script src="/js/admin/pages/manageReviewers.js"></script>
+    <script src="/js/admin/pages/manageSubjects.js"></script>
+    <script src="/js/admin/pages/reportsAnalytics.js"></script>
+    <script src="/js/admin/pages/systemSettings.js"></script>
+
+    <script>
+        // Password toggle utility
+        function togglePassword(inputId) {
+            const input = document.getElementById(inputId);
+            if (input.type === 'password') {
+                input.type = 'text';
+            } else {
+                input.type = 'password';
+            }
+        }
+
+        // Initialize admin app
+        const adminApp = new AdminApp();
+        adminApp.init();
+    </script>
+</body>
+</html>

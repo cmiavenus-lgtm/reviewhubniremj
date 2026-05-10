@@ -1,0 +1,125 @@
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .notes-container {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+    
+    .notes-sidebar {
+        max-height: 300px;
+    }
+    
+    .progress-grid,
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .settings-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .settings-sidebar {
+        position: relative;
+        top: 0;
+    }
+    
+    .settings-tabs {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+    
+    .settings-tab {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+    
+    .page-header h1 {
+        font-size: 24px;
+    }
+    
+    .stats-grid,
+    .progress-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .flashcard {
+        height: 300px;
+        min-height: 300px;
+    }
+    
+    .card-content {
+        font-size: 18px;
+    }
+    
+    .card-text {
+        font-size: 20px;
+    }
+    
+    .question-text {
+        font-size: 16px;
+    }
+    
+    .question-choices {
+        grid-template-columns: 1fr;
+    }
+    
+    .flashcard-bottom-controls {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    
+    .session-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .exam-footer {
+        flex-direction: column;
+    }
+    
+    .session-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .exam-3col-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .exam-sidebar-left,
+    .exam-sidebar-right {
+        position: relative;
+        top: 0;
+    }
+    
+    .settings-content {
+        padding: 20px;
+    }
+    
+    .page-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .danger-zone-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .danger-warning {
+        flex-direction: column;
+    }
+}
